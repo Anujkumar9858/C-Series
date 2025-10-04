@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=kaushan+script&family=poppins&display=swap');
+ 
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'poppins', sans-ser  if;
+}
+
+#banner{
+    background: linear-gradient(rgba(0,0,0,0.5),#009688),url('image/pexels-thgusstavo-santana-2061820.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.logo{
+    width: 140px;
+    position: absolute;
+    top: 4%;
+    left: 10%;
+}
+
+.banner-text{
+     text-align: center;
+     color: #fff;
+     padding-top: 180px;
+}
+
+,.banner-text h1{
+    font-size: 130px;
+    font-family: 'kaushan script', cursive ;
+}
+
+.banner-text p{
+    font-size: 20px;
+    font-style: italic;
+}
+.banner-btn{
+    margin: 70px auto 0;
+}
+
+.banner-btn a{
+    width: 150px;
+    display: inline-block; 
+    margin: 0 10px;
+    padding: 12px 0;
+    color: #fff;
+    border: 0.5px solid #fff;
+}
